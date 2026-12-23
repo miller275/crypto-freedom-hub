@@ -2,10 +2,10 @@
 	"name": "Fear and Greed Index",
 	"data": [
 		{
-			"value": "12",
+			"value": "10",
 			"value_classification": "Extreme Fear",
-			"timestamp": "1797897600",
-			"time_until_update": "13766"
+			"timestamp": "1797984000",
+			"time_until_update": "82838"
 		}
 	],
 	"metadata": {
